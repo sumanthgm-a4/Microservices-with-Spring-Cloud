@@ -82,6 +82,7 @@ Finally, boot up all containers:
 ```bash
 docker compose up --build
 ```
+**NOTE**: This docker pull thingy doesn't work anymore, I have added email verification via a token, and the email and the password needa be set manually.
 
 Note: Make sure the docker-compose.yaml file is present and run the above command from the directory containing it.
 This ensures all containers start correctly and services can communicate via the API Gateway.
