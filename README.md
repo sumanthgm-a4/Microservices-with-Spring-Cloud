@@ -82,9 +82,9 @@ Finally, boot up all containers:
 ```bash
 docker compose up --build
 ```
-**NOTE**: This docker pull thingy doesn't work anymore, I have added email verification via a token, and the email and the password needa be set manually.
+**NOTE**: I haven't pushed the latest auth-server image (after adding email token verification) into Docker Hub. So if you pull and run the images, you'd not have the Email Verification functionality. Everything else still works as expected.
 
-Note: Make sure the docker-compose.yaml file is present and run the above command from the directory containing it.
+**NOTE**: Make sure the docker-compose.yaml file is present and run the above command from the directory containing it.
 This ensures all containers start correctly and services can communicate via the API Gateway.
 
 ```mermaid
