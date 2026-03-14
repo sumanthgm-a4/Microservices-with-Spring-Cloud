@@ -83,8 +83,10 @@ Finally, boot up all containers:
 docker compose up --build
 ```
 
-Note: Make sure the docker-compose.yaml file is present and run the above command from the directory containing it.
+**NOTE**: Make sure the docker-compose.yaml file is present and run the above command from the directory containing it.
 This ensures all containers start correctly and services can communicate via the API Gateway.
+
+**NOTE**: This branch code doesn't have Email Verification included
 
 ```mermaid
 flowchart LR
